@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your generated text artwork.">
+  <title>Your artwork | Pixel → Text</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="result-body">
+  <header class="result-topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">▦</span> PIXEL<span class="muted">→</span>TEXT</a>
+    <div class="result-actions">
+      <a class="secondary-button" href="index.html">← New image</a>
+      <button class="primary-button compact" id="downloadBtn" type="button">Download .txt ↓</button>
+    </div>
+  </header>
+  <main class="result-main">
+    <div class="result-heading">
+      <div><p class="eyebrow">YOUR CREATION / 02</p><h1 id="resultTitle">ASCII artwork</h1></div>
+      <span class="result-meta" id="resultMeta">READY TO VIEW</span>
+    </div>
+    <section class="art-frame" id="artFrame">
+      <div class="art-toolbar"><span><i></i> LIVE PREVIEW</span><span id="artDimensions"></span></div>
+      <div class="art-scroll" id="artScroll">
+        <pre id="artwork" aria-label="Generated image artwork"></pre>
+      </div>
+    </section>
+    <p class="result-tip">Tip: Zoom in or out with your browser to explore the details. On smaller screens, scroll horizontally to see the entire artwork.</p>
+  </main>
+  <script src="result.js"></script>
+</body>
+</html>

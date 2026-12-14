@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert images into ASCII art, binary art, and block art.">
+  <title>Pixel → Text | Image Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">▦</span> PIXEL<span class="muted">→</span>TEXT</a>
+      <span class="top-note">IMAGE CONVERTER / 01</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR IMAGE, REIMAGINED</p>
+      <h1>Turn pixels into<br><span class="gradient-text">something else.</span></h1>
+      <p class="intro-copy">Upload an image, choose a visual language, and generate a full-screen text version of your picture.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="upload-panel">
+        <div class="section-heading"><span>01</span><h2>Choose an image</h2></div>
+        <label class="dropzone" id="dropzone" for="imageInput">
+          <input id="imageInput" type="file" accept="image/*">
+          <span class="upload-icon">＋</span>
+          <strong>Drop your image here</strong>
+          <span>or <u>browse files</u></span>
+          <small>PNG, JPG, WEBP, GIF · Use a clear image for best results</small>
+        </label>
+        <div class="preview-wrap" id="previewWrap" hidden>
+          <img id="preview" alt="Selected image preview">
+          <div class="preview-info"><span id="fileName">image.png</span><button class="text-button" id="removeImage" type="button">Remove ×</button></div>
+        </div>
+      </div>
+
+      <div class="settings-panel">
+        <div class="section-heading"><span>02</span><h2>Make it yours</h2></div>
+        <label class="field-label" for="styleSelect">OUTPUT STYLE</label>
+        <div class="style-grid">
+          <label class="style-option selected"><input type="radio" name="style" value="ascii" checked><span class="style-symbol">Aa</span><b>ASCII</b><small>Characters</small></label>
+          <label class="style-option"><input type="radio" name="style" value="binary"><span class="style-symbol">01</span><b>Binary</b><small>0 and 1</small></label>
+          <label class="style-option"><input type="radio" name="style" value="blocks"><span class="style-symbol">▩</span><b>Blocks</b><small>Unicode shades</small></label>
+        </div>
+
+        <div class="control-row">
+          <div><label class="field-label" for="widthRange">DETAIL / WIDTH</label><p class="control-hint">More columns = finer detail</p></div>
+          <strong id="widthValue">120</strong>
+        </div>
+        <input id="widthRange" class="range" type="range" min="40" max="220" value="120" step="10">
+        <div class="range-labels"><span>40 · Simple</span><span>220 · Detailed</span></div>
+
+        <label class="check-row"><input id="invert" type="checkbox"><span>Invert brightness</span></label>
+        <label class="check-row"><input id="colorMode" type="checkbox" checked><span>Use original image colors <small>(ASCII / blocks)</small></span></label>
+        <button class="primary-button" id="generateBtn" type="button" disabled>Generate artwork <span>↗</span></button>
+        <p class="privacy-note">Your image is processed in your browser. It is not uploaded to a server.</p>
+      </div>
+    </section>
+    <footer><span>PIXEL → TEXT</span><span>MADE FOR THE CURIOUS.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
